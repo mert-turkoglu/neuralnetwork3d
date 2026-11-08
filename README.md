@@ -1,5 +1,7 @@
 # nn3d
 
+[![PyPI](https://img.shields.io/pypi/v/nn3d)](https://pypi.org/project/nn3d/) [![Python](https://img.shields.io/pypi/pyversions/nn3d)](https://pypi.org/project/nn3d/) [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
 Watch neural networks train in **live 3D** in your browser. Every layer's activation and every connection's weight stream in real time.
 
 ```python
@@ -120,3 +122,11 @@ The compiled output is part of the package, so the result of `npm run build` mus
 ```bash
 PYTHONPATH=src python examples/churn_canli.py
 ```
+
+## Roadmap
+
+Planned work (tests, CI, PyTorch support, release automation) is in [ROADMAP.md](ROADMAP.md) and the [milestones](../../milestones).
+
+## License
+
+[Apache-2.0](LICENSE) © Mert Türkoğlu · [mertturkoglu.com](https://www.mertturkoglu.com)
