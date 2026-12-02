@@ -27,7 +27,7 @@ keras = ["keras>=3.0", "numpy>=1.22"]
 dev = ["pytest>=7"]
 
 [project.urls]
-Homepage = "https://github.com/tw4/neuralnetwork3d"
+Homepage = "https://github.com/mert-turkoglu/neuralnetwork3d"
 Website = "https://mertturkoglu.com"
 
 [tool.hatch.build.targets.wheel]
