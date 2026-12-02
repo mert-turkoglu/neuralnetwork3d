@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "nn3d"
-version = "0.1.1"
+version = "0.1.2"
 description = "Watch neural networks train in live 3D in your browser - for Keras/TensorFlow"
 readme = "README.md"
 requires-python = ">=3.9"
